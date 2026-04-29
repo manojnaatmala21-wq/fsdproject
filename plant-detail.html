@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Detail - Leafy Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo"><h2>🌱 Leafy Life</h2></div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="discover.html" class="nav-item active">Discover</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" id="plantDetailContainer">
+        <!-- Content injected dynamically via script.js -->
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Leafy Life. Made with 💚 for plant lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Ensure the plant details are rendered as soon as the page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof renderPlantDetail === 'function') {
+                renderPlantDetail();
+            }
+        });
+    </script>
+</body>
+</html>

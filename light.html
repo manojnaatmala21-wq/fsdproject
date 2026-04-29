@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light Based - Leafy Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo"><h2>🌱 Leafy Life</h2></div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="discover.html" class="nav-item active">Discover</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Select Light Level</h1>
+        <div class="category-grid">
+            <div class="cat-card" onclick="setSessionFilter('light', 'low')" style="cursor: pointer;">
+                <div style="font-size: 50px; margin-bottom: 20px;">🌙</div>
+                <h3>Low Light</h3>
+                <p>Perfect for darker corners and north-facing windows.</p>
+            </div>
+            <div class="cat-card" onclick="setSessionFilter('light', 'medium')" style="cursor: pointer;">
+                <div style="font-size: 50px; margin-bottom: 20px;">⛅</div>
+                <h3>Medium Light</h3>
+                <p>Indirect sunlight, great for most indoor plants.</p>
+            </div>
+            <div class="cat-card" onclick="setSessionFilter('light', 'high')" style="cursor: pointer;">
+                <div style="font-size: 50px; margin-bottom: 20px;">☀️</div>
+                <h3>High Light</h3>
+                <p>Direct sun or bright continuous light.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Leafy Life. Made with 💚 for plant lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

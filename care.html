@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Based - Leafy Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo"><h2>🌱 Leafy Life</h2></div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="discover.html" class="nav-item active">Discover</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Select Maintenance Level</h1>
+        <div class="category-grid">
+            <div class="cat-card" onclick="setSessionFilter('care', 'low')" style="cursor: pointer;">
+                <div style="font-size: 50px; margin-bottom: 20px;">🧘</div>
+                <h3>Low Maintenance</h3>
+                <p>Virtually unkillable plants that require very little attention.</p>
+            </div>
+            <div class="cat-card" onclick="setSessionFilter('care', 'medium')" style="cursor: pointer;">
+                <div style="font-size: 50px; margin-bottom: 20px;">💧</div>
+                <h3>Medium Maintenance</h3>
+                <p>Plants that need a regular watering schedule and some love.</p>
+            </div>
+            <div class="cat-card" onclick="setSessionFilter('care', 'high')" style="cursor: pointer;">
+                <div style="font-size: 50px; margin-bottom: 20px;">🎭</div>
+                <h3>High Maintenance</h3>
+                <p>For plant enthusiasts who enjoy routine care and misting.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Leafy Life. Made with 💚 for plant lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

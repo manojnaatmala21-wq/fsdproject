@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescue Hub - Leafy Life</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <h2><i class="fas fa-leaf"></i> Leafy Life</h2>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="planting.html" class="nav-item">How to Plant</a>
+                <a href="rescue.html" class="nav-item active">Rescue</a>
+                <a href="expert_tips.html" class="nav-item">Expert Tips</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <i class="fas fa-hand-holding-medical" style="font-size: 50px; color: #10b981; margin-bottom: 15px;"></i>
+            <h2 class="section-title" style="margin-bottom: 15px;">Plant Rescue Hub</h2>
+            <p style="color: var(--text-light); font-size: 18px; max-width: 600px; margin: 0 auto;">
+                Select what's happening to your plant to view the immediate emergency protocol directly below.
+            </p>
+        </div>
+
+        <div class="rescue-grid">
+            <div onclick="showRescueOption('dried')" class="rescue-card-giant" style="border-bottom-color: #8D6E63;">
+                <i class="fas fa-droplet-slash" style="color: #8D6E63;"></i>
+                <h3>Dried/Dead Plant</h3>
+            </div>
+            <div onclick="showRescueOption('yellow')" class="rescue-card-giant" style="border-bottom-color: #FBC02D;">
+                <i class="fas fa-leaf" style="color: #FBC02D;"></i>
+                <h3>Yellowing Leaves</h3>
+            </div>
+            <div onclick="showRescueOption('falling')" class="rescue-card-giant" style="border-bottom-color: #4DB6AC;">
+                <i class="fas fa-wind" style="color: #4DB6AC;"></i>
+                <h3>Leaves Falling Fast</h3>
+            </div>
+            <div onclick="showRescueOption('nogrowth')" class="rescue-card-giant" style="border-bottom-color: #7986CB;">
+                <i class="fas fa-ruler-vertical" style="color: #7986CB;"></i>
+                <h3>Stunted Growth</h3>
+            </div>
+            <div onclick="showRescueOption('noflower')" class="rescue-card-giant" style="border-bottom-color: #BA68C8;">
+                <i class="fas fa-spa" style="color: #BA68C8;"></i>
+                <h3>Won't Flower</h3>
+            </div>
+        </div>
+
+        <!-- Dynamic JS Content renders here -->
+        <div id="dynamicRescueContent" style="margin-top: 50px;">
+            <p style="text-align:center; color: var(--text-light);">Select a condition above to view the care instructions.</p>
+        </div>
+
+    </main>
+
+    <footer style="margin-top: 150px;">
+        <p>&copy; 2026 Leafy Life. Emergency Plant Department.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
